@@ -46,3 +46,7 @@ debug_schema.log
 
 # Misc scratch
 project .txt
+
+# Removed from initial copy — unrelated experimental code
+mcp_servers/
+1685fa.pdf

@@ -1,4 +1,0 @@
-mcp
-google-generativeai
-python-dotenv
-pillow
