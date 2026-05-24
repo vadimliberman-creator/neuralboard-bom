@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+requests
+jinja2
+pdfplumber
+anthropic
+python-dotenv
+langsmith
+langchain
+langchain-anthropic
+langgraph
